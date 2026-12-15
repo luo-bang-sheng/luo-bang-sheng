@@ -1,4 +1,4 @@
-## Hi there 👋
+## 落榜生 👋
 
 <!--
 **luo-bang-sheng/luo-bang-sheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
