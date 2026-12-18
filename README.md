@@ -34,8 +34,7 @@
 ⣻⣸⢺⢿⣷⣻⡿⡧⣟⣞⣝⡷⡽⣽⣞⣯⣟⢾⢿⣷⠁⠣⡑⡅⡑⢐⢐⠡⠊⢌⢂⢂⠅⠡⡡⡑⡠⡊⠀⢸⣿⡿⣞⣯⢿⣳⣻⢾⣻⣿⣿⣿⣷⣦⣤⣀
 
 个人荣誉 ───────────────────────────────────────────────
-2026 华为软件精英挑战赛
-京津东北赛区 · 一等奖</pre>
+2026 华为软件精英挑战赛 · 京津东北赛区 · 一等奖</pre>
 
 </details>
 
@@ -75,7 +74,6 @@
 ⣻⣸⢺⢿⣷⣻⡿⡧⣟⣞⣝⡷⡽⣽⣞⣯⣟⢾⢿⣷⠁⠣⡑⡅⡑⢐⢐⠡⠊⢌⢂⢂⠅⠡⡡⡑⡠⡊⠀⢸⣿⡿⣞⣯⢿⣳⣻⢾⣻⣿⣿⣿⣷⣦⣤⣀
 
 Honors ─────────────────────────────────────────────────
-2026 Huawei Software Elite Challenge
-First Prize · Beijing–Tianjin–Northeast China Region</pre>
+2026 Huawei Software Elite Challenge · Beijing–Tianjin–Northeast China Region · First Prize</pre>
 
 </details>
